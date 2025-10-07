@@ -1,0 +1,15 @@
+{
+  "name": "orange-boosted-project",
+  "version": "1.0.0",
+  "description": "A project built with Orange Boosted Bootstrap",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["orange", "boosted", "bootstrap", "css-framework"],
+  "author": "MarwenBenammou",
+  "license": "MIT",
+  "devDependencies": {
+    "boosted": "^5.3.3"
+  }
+}

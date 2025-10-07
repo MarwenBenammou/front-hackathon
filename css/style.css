@@ -1,0 +1,374 @@
+/* Custom styles for Orange Dashboard */
+
+body {
+    background-color: #f5f5f5;
+    font-family: HelvNeue, Helvetica, Arial, sans-serif;
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+}
+
+/* Enhanced Button Ergonomics */
+.btn {
+    min-height: 44px; /* Minimum touch target size for accessibility */
+    padding: 10px 20px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-sm {
+    min-height: 38px;
+    padding: 8px 16px;
+    font-size: 0.875rem;
+}
+
+/* Button Groups - Better spacing */
+.btn-group {
+    gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.btn-group .btn {
+    margin: 0;
+}
+
+/* Primary Buttons */
+.btn-primary {
+    background-color: #ff7900;
+    border-color: #ff7900;
+    color: white;
+    box-shadow: 0 2px 4px rgba(255, 121, 0, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: #e56d00;
+    border-color: #e56d00;
+    box-shadow: 0 4px 8px rgba(255, 121, 0, 0.3);
+}
+
+.btn-primary:active:not(:disabled), 
+.btn-primary:focus {
+    background-color: #cc6000;
+    border-color: #cc6000;
+}
+
+/* Outline Buttons - Better contrast and padding */
+.btn-outline-primary,
+.btn-outline-secondary,
+.btn-outline-success,
+.btn-outline-info,
+.btn-outline-warning,
+.btn-outline-danger {
+    border-width: 2px;
+    font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ff7900;
+    border-color: #ff7900;
+    color: white;
+}
+
+.btn-outline-success:hover {
+    background-color: #28a745;
+    border-color: #28a745;
+    color: white;
+}
+
+.btn-outline-info:hover {
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+    color: white;
+}
+
+.btn-outline-warning:hover {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #000;
+}
+
+.btn-outline-danger:hover {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+/* Icon spacing in buttons */
+.btn svg,
+.btn .spinner-border {
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+/* Modal buttons - better spacing */
+.modal-footer {
+    gap: 10px;
+}
+
+.modal-footer .btn {
+    min-width: 100px;
+}
+
+/* Disabled state */
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: none !important;
+}
+
+/* Large buttons for primary actions */
+.btn-lg {
+    min-height: 50px;
+    padding: 12px 24px;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Flex gap utilities for button groups */
+.gap-2 {
+    gap: 0.5rem !important;
+}
+
+/* Form select ergonomics */
+.form-select {
+    min-height: 44px;
+    padding: 10px 36px 10px 12px;
+    border-radius: 6px;
+    border: 2px solid #dee2e6;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-select:focus {
+    border-color: #ff7900;
+    box-shadow: 0 0 0 0.2rem rgba(255, 121, 0, 0.25);
+}
+
+/* Responsive button adjustments */
+@media (max-width: 768px) {
+    .btn {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .modal-footer {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .modal-footer .btn {
+        width: 100%;
+    }
+    
+    .d-flex.gap-2 {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+
+/* Focus states for accessibility */
+.btn:focus,
+.btn:focus-visible {
+    outline: 3px solid rgba(255, 121, 0, 0.5);
+    outline-offset: 2px;
+}
+
+.form-select:focus-visible {
+    outline: 3px solid rgba(255, 121, 0, 0.5);
+    outline-offset: 2px;
+}
+
+/* Chatbot Styles */
+.chat-container {
+    background-color: #fff;
+}
+
+.chat-message {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.chat-message.user {
+    background-color: #ff7900;
+    color: white;
+    margin-left: auto;
+    text-align: right;
+}
+
+.chat-message.bot {
+    background-color: #e9ecef;
+    color: #000;
+}
+
+/* Calendar Styles */
+.calendar-table td {
+    height: 100px;
+    vertical-align: top;
+    position: relative;
+    cursor: pointer;
+}
+
+.calendar-table td:hover {
+    background-color: #f8f9fa;
+}
+
+.calendar-day {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.calendar-event {
+    background-color: #ff7900;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    margin-bottom: 2px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calendar-event.google-event {
+    background-color: #4285f4;
+    border-left: 3px solid #34a853;
+}
+
+.today {
+    background-color: #fff3e0 !important;
+}
+
+.other-month {
+    color: #ccc;
+}
+
+/* To-Do List Styles */
+.task-card {
+    border-left: 4px solid #ff7900;
+}
+
+.task-card.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.priority-high {
+    border-left-color: #dc3545;
+}
+
+.priority-medium {
+    border-left-color: #ffc107;
+}
+
+.priority-low {
+    border-left-color: #28a745;
+}
+
+.filter-btn.active {
+    background-color: #ff7900;
+    color: white;
+    border-color: #ff7900;
+}
+
+/* Archive Styles */
+.folder-tree {
+    list-style: none;
+    padding-left: 0;
+}
+
+.folder-item {
+    cursor: pointer;
+    padding: 8px;
+    margin: 4px 0;
+    border-radius: 4px;
+}
+
+.folder-item:hover {
+    background-color: #f8f9fa;
+}
+
+.folder-item.active {
+    background-color: #ff7900;
+    color: white;
+}
+
+.folder-icon::before {
+    content: "📁 ";
+}
+
+.file-icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+/* Mail Styles */
+.email-item {
+    cursor: pointer;
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px;
+}
+
+.email-item:hover {
+    background-color: #f8f9fa;
+}
+
+.email-item.unread {
+    font-weight: bold;
+    background-color: #fff3e0;
+}
+
+.email-item.active {
+    background-color: #ff7900;
+    color: white;
+}
+
+.email-subject {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.email-preview {
+    color: #6c757d;
+    font-size: 0.875rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.email-item.active .email-preview {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .calendar-table td {
+        height: 60px;
+        font-size: 0.75rem;
+    }
+    
+    .calendar-event {
+        font-size: 0.65rem;
+    }
+}
